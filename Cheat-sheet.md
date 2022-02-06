@@ -57,6 +57,18 @@ iterate trough an vec example:
 
     }
 
+### how to make constants (variables that are in global scope and unchangable)
+syntax: <br>
+const: MAXIMUM_NUMBER: u8 = 20; <br>
+(: u8 declares the data type) <br>
+
+good usecase for it: <br>
+
+    fn main() {
+        for n in 1..MAXIMUM_NUMBER{
+            println!("{}, n)
+            }
+    }
 
 ## important key princibles
 comming soon
