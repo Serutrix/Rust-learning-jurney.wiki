@@ -7,4 +7,4 @@ I really like the structure and deam its fast, but it also helps me to make my c
 also I think its an good choice for many things I want to do in the future
 
 ## my own little cheat sheet
-click here!
+[click here!](https://github.com/Serutrix/Rust-learning-jurney/wiki/Cheat-sheet)
